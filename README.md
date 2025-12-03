@@ -14,13 +14,13 @@ Build the image:
 docker build -t fitkowsky_mike_ui_garden_build_checks .
 ```
 
-Run the site on localhost:8083:
+Run the site on localhost:8018:
 
 ```bash
 docker run --name fitkowsky_mike_coding_assignment13 -p 8018:80 -d fitkowsky_mike_ui_garden_build_checks
 ```
 
-Open your browser to: http://localhost:8083
+Open your browser to: http://localhost:8018
 
 To stop and remove the container:
 
