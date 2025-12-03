@@ -1,0 +1,14 @@
+]]
+
+echo "Running Pre-Commit Checks..."
+
+echo "1. Checking Formatting (Prettier)..."
+npm run format:check
+
+echo "2. Checking Logic (ESLint)..."
+npm run lint
+
+echo "3. Running Tests..."
+npm run test:ci
+
+echo "All checks passed"

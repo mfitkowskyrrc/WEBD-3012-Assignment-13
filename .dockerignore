@@ -1,0 +1,17 @@
+# Node and build artifacts
+node_modules
+build
+npm-debug.log
+.env
+
+# Git
+.git
+.github
+
+# Local configs and IDE files
+.vscode
+*.log
+
+# Dockerfile and README are excluded from context to avoid copying twice
+Dockerfile
+README.md
